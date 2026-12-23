@@ -1,183 +1,209 @@
 <div align="center">
 
-  <!-- Header Banner -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,30,40,50&height=200&section=header&text=KENNY%20JOSIAH&fontSize=48&fontAlign=50&fontAlignY=38&animation=twinkling&desc=Full-Stack%20and%20AI%20Software%20Engineer&descSize=18&descAlign=50&descAlignY=66" width="100%"/>
+  <!-- Cyberpunk Neon Hero Banner -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:07070d,35:1a0033,70:ff007f,100:00f5ff&height=220&section=header&text=KENNY%20JOSIAH%20SILAEN&fontSize=42&fontColor=fcee0a&fontAlignY=38&desc=%5B%20IT%20PROJECT%20MANAGER%20%2F%2F%20FULL-STACK%20%26%20AI%20ENGINEER%20%5D&descSize=15&descColor=00f5ff&descAlignY=63&animation=twinkling&stroke=00f5ff&strokeWidth=1" width="100%" alt="Kenny Josiah Silaen Cyberpunk Banner"/>
+
+  <!-- Neon Glitch Divider -->
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00f5ff,50:ff007f,100:fcee0a&height=3&section=header" width="90%" alt="Neon Divider"/>
 
   <br/><br/>
 
-  <!-- Sci-Fi Typing Effect -->
-  <a href="https://readme-typing-svg.demolab.com">
-    <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=22&pause=1000&color=00F2FE&center=true&vCenter=true&width=600&height=45&lines=%E2%9A%A1+WELCOME+TO+MY+CYBERSPACE+%E2%9A%A1;%3E+FULL-STACK+%2B+AI+SOFTWARE+ENGINEER;%3E+BUILDING+SMART+BOTS+and+NEXT-GEN+WEB+APPS;%3E+EXPLORING+AGENTIC+AI+SYSTEMS+%F0%9F%9A%80" alt="Typing SVG" />
+  <!-- Cyberdeck Typing Terminal -->
+  <a href="https://kenny-portfolio-roan.vercel.app">
+    <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=19&duration=2600&pause=900&color=00F5FF&center=true&vCenter=true&width=720&height=42&lines=%5BSYS.ONLINE%5D+%E2%9A%A1+WELCOME+TO+NIGHT+CITY+%2F%2F+%40KENSMOBA;%3E+RUST+DESKTOP+%26+REAL-TIME+A%2FV+ENGINES;%3E+ELECTRON+%2B+WEBRTC+60+FPS+REMOTE+DESKTOP;%3E+NEXT.JS+%2B+TAURI+V2+%2B+TYPESCRIPT+%2B+SUPABASE;%3E+DEPLOYING+AI+%26+AGENTIC+SYSTEMS" alt="Typing SVG" />
   </a>
 
   <br/><br/>
 
-  <!-- Real-time Live Counters & Badges -->
+  <!-- Live Neon HUD Badges -->
   <p align="center">
-    <a href="https://github.com/kensmoba?tab=followers"><img src="https://img.shields.io/github/followers/kensmoba?style=for-the-badge&color=00F2FE&labelColor=0D1117&logo=github" alt="Followers"/></a>
-    <a href="https://github.com/kensmoba?tab=repositories"><img src="https://img.shields.io/badge/Repos-4%20Public-4FACFE?style=for-the-badge&labelColor=0D1117&logo=git" alt="Repos"/></a>
-    <a href="https://github.com/kensmoba"><img src="https://img.shields.io/github/stars/kensmoba?style=for-the-badge&color=6B11FF&labelColor=0D1117&logo=apachespark" alt="Stars"/></a>
-    <img src="https://komarev.com/ghpvc/?username=kensmoba&color=00f2fe&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views"/>
+    <a href="https://kenny-portfolio-roan.vercel.app">
+      <img src="https://img.shields.io/badge/PORTFOLIO-LIVE%20DECK-FCEE0A?style=for-the-badge&labelColor=07070D&logo=vercel&logoColor=FCEE0A" alt="Live Portfolio"/>
+    </a>
+    <a href="https://github.com/kensmoba?tab=followers">
+      <img src="https://img.shields.io/github/followers/kensmoba?style=for-the-badge&color=00F5FF&labelColor=07070D&logo=github&logoColor=00F5FF" alt="Followers"/>
+    </a>
+    <a href="https://github.com/kensmoba?tab=repositories">
+      <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fkensmoba&query=%24.public_repos&label=REPOS&style=for-the-badge&color=FF007F&labelColor=07070D&logo=git&logoColor=FF007F" alt="Public Repos"/>
+    </a>
+    <a href="https://github.com/kensmoba">
+      <img src="https://komarev.com/ghpvc/?username=kensmoba&color=9D00FF&labelColor=07070D&style=for-the-badge&label=TRAFFIC" alt="Profile Views"/>
+    </a>
   </p>
 
 </div>
 
 <br/>
 
-<!-- Terminal Window Style System Info -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:07070d,25:ff007f,50:00f5ff,75:9d00ff,100:07070d&height=2" width="100%" alt="Divider"/>
+</div>
+
+### `// NETRUNNER_PROFILE.JSON`
+
+```json
+{
+  "identity"    : "Kenny Josiah Silaen, S.Kom.",
+  "handle"      : "@kensmoba",
+  "class"       : "IT Project Manager // Full-Stack, Desktop & AI Engineer",
+  "uplink"      : "https://kenny-portfolio-roan.vercel.app",
+  "active_mods" : [
+    "Smartlab-Video-Studio  -> Rust native videotron & audio/SFX engine",
+    "Kenscreen              -> 60 FPS WebRTC + Win32 remote desktop",
+    "KasKu                  -> Tauri v2 + Supabase real-time finance OS"
+  ],
+  "core_stack"  : ["Rust", "TypeScript", "React", "Next.js", "Electron", "Tauri v2", "Python"],
+  "system_state": "ONLINE // READY TO SHIP"
+}
+```
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:07070d,25:00f5ff,50:fcee0a,75:ff007f,100:07070d&height=2" width="100%" alt="Divider"/>
+</div>
+
+<div align="center">
+
+### `⚡ DEPLOYED_MODULES // FEATURED PROJECTS`
+
 <table width="100%">
   <tr>
-    <td bgcolor="#0d1117">
-      <div align="left">
-        <code>🔴 🟡 🟢 <b>kenny@cyber-workstation:~</b></code>
-        <hr style="border: 0.5px solid #21262d;"/>
-        <pre><code>{
-  "developer": "Kenny Josiah",
-  "alias": "@kensmoba",
-  "role": "Full-Stack & AI Software Engineer",
-  "focus": "Generative AI, Web Applications & Enterprise Systems",
-  "current_building": "AI Chatbots with Google Gemini API & Interactive Web Apps",
-  "status": "Online & Ready for Innovation 🚀"
-}</code></pre>
-      </div>
+    <td width="50%" valign="top">
+      <h4>▸ <a href="https://github.com/kensmoba/Smartlab-Video-Studio">Smartlab-Video-Studio</a></h4>
+      <p>Native desktop videotron & dual-window projector controller engineered in Rust with parallel BGM/SFX audio engine, countdown HUD & local FFmpeg video playback.</p>
+      <img src="https://img.shields.io/badge/RUST-07070D?style=flat-square&logo=rust&logoColor=FCEE0A&labelColor=07070D"/>
+      <img src="https://img.shields.io/badge/EGUI%20%2F%20EFRAME-FF007F?style=flat-square"/>
+      <img src="https://img.shields.io/badge/RODIO-9D00FF?style=flat-square"/>
+    </td>
+    <td width="50%" valign="top">
+      <h4>▸ <a href="https://github.com/kensmoba/Kenscreen">Kenscreen</a></h4>
+      <p>60 FPS hardware-accelerated P2P remote desktop for Windows. WebRTC streaming, native Win32 <code>SendInput</code> control, unattended PIN/HMAC auth, multi-monitor switch & 2-way file transfer.</p>
+      <img src="https://img.shields.io/badge/ELECTRON-07070D?style=flat-square&logo=electron&logoColor=00F5FF"/>
+      <img src="https://img.shields.io/badge/WEBRTC-FF007F?style=flat-square&logo=webrtc&logoColor=white"/>
+      <img src="https://img.shields.io/badge/REACT-00F5FF?style=flat-square&logo=react&logoColor=07070D"/>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>▸ <a href="https://github.com/kensmoba/kasku">KasKu</a></h4>
+      <p>Cross-platform personal finance monitor (Desktop Tauri v2 + Mobile Web/PWA) with multi-wallet analytics, CSV/XLSX reports & real-time Supabase cloud sync.</p>
+      <img src="https://img.shields.io/badge/TAURI%20V2-00F5FF?style=flat-square&logo=tauri&logoColor=07070D"/>
+      <img src="https://img.shields.io/badge/TYPESCRIPT-9D00FF?style=flat-square&logo=typescript&logoColor=white"/>
+      <img src="https://img.shields.io/badge/SUPABASE-07070D?style=flat-square&logo=supabase&logoColor=3ECF8E"/>
+    </td>
+    <td width="50%" valign="top">
+      <h4>▸ <a href="https://github.com/kensmoba/SmartCamPro">SmartCamPro</a></h4>
+      <p>Turns any Android or iPhone into a 60 FPS HD wireless (LAN) or USB webcam for Windows with real-time filters, zoom, flashlight control & custom virtual camera driver.</p>
+      <img src="https://img.shields.io/badge/PYTHON-FCEE0A?style=flat-square&logo=python&logoColor=07070D"/>
+      <img src="https://img.shields.io/badge/JAVASCRIPT-07070D?style=flat-square&logo=javascript&logoColor=FCEE0A"/>
+      <img src="https://img.shields.io/badge/VIRTUAL%20CAM-FF007F?style=flat-square"/>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>▸ <a href="https://github.com/kensmoba/kenny-portfolio">kenny-portfolio</a> · <a href="https://kenny-portfolio-roan.vercel.app">[LIVE]</a></h4>
+      <p>Official interactive portfolio website featuring light/dark theme engine, topographical waves, 3D coverflow project showcase & interactive trait cards.</p>
+      <img src="https://img.shields.io/badge/TYPESCRIPT-00F5FF?style=flat-square&logo=typescript&logoColor=07070D"/>
+      <img src="https://img.shields.io/badge/VERCEL-07070D?style=flat-square&logo=vercel&logoColor=white"/>
+    </td>
+    <td width="50%" valign="top">
+      <h4>▸ <a href="https://github.com/kensmoba/chatbot-ai-gemini">chatbot-ai-gemini</a></h4>
+      <p>Conversational AI web assistant powered by Google Gemini API with sleek, fast client-side interaction.</p>
+      <img src="https://img.shields.io/badge/JAVASCRIPT-FF007F?style=flat-square&logo=javascript&logoColor=white"/>
+      <img src="https://img.shields.io/badge/GEMINI%20AI-9D00FF?style=flat-square&logo=googlegemini&logoColor=white"/>
     </td>
   </tr>
 </table>
 
-<br/>
-
-<!-- Categorized Tech Matrix -->
-<div align="center">
-  <h3>🛠️ Technical Capabilities & Stack</h3>
-  <br/>
-  
-  <table>
-    <tr>
-      <td align="right"><b>Languages</b></td>
-      <td align="left">
-        <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=js,py,cpp,html,css&theme=dark" /></a>
-      </td>
-    </tr>
-    <tr>
-      <td align="right"><b>Frameworks & Web</b></td>
-      <td align="left">
-        <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=nodejs,express,react,tailwind&theme=dark" /></a>
-      </td>
-    </tr>
-    <tr>
-      <td align="right"><b>Tools & Environment</b></td>
-      <td align="left">
-        <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker,linux,figma&theme=dark" /></a>
-      </td>
-    </tr>
-  </table>
 </div>
 
-<br/>
-
-<!-- Featured Projects -->
 <div align="center">
-  <h3>⚡ Featured Projects & Repositories</h3>
-  <br/>
-  
-  <table width="100%">
-    <tr>
-      <td width="50%" align="left">
-        <h4>🤖 <a href="https://github.com/kensmoba/chatbot-ai-gemini">chatbot-ai-gemini</a></h4>
-        <p>Intelligent Chatbot AI powered by Google Gemini API.</p>
-        <p>
-          <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
-          <img src="https://img.shields.io/badge/Gemini%20AI-8E75B2?style=flat-square&logo=googlegemini&logoColor=white"/>
-        </p>
-      </td>
-      <td width="50%" align="left">
-        <h4>🎮 <a href="https://github.com/kensmoba/jangkenpong">jangkenpong</a></h4>
-        <p>Interactive Rock-Paper-Scissors web game application.</p>
-        <p>
-          <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
-          <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
-        </p>
-      </td>
-    </tr>
-    <tr>
-      <td width="50%" align="left">
-        <h4>💼 <a href="https://github.com/kensmoba/odoo-valortag">odoo-valortag</a></h4>
-        <p>Custom enterprise extension module for Odoo ERP.</p>
-        <p>
-          <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-          <img src="https://img.shields.io/badge/Odoo-714B67?style=flat-square&logo=odoo&logoColor=white"/>
-        </p>
-      </td>
-      <td width="50%" align="left">
-        <h4>🤖 <a href="https://github.com/kensmoba/chatbot-ai-gemini5">chatbot-ai-gemini5</a></h4>
-        <p>Modern web interface for Gemini AI Chatbot application.</p>
-        <p>
-          <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
-          <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
-        </p>
-      </td>
-    </tr>
-  </table>
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:07070d,25:9d00ff,50:00f5ff,75:ff007f,100:07070d&height=2" width="100%" alt="Divider"/>
 </div>
 
-<br/>
-
-<!-- GitHub Live Analytics -->
 <div align="center">
-  <h3>📊 Performance Analytics & Activity</h3>
-  <br/>
 
-  <!-- Live Streak Counter -->
-  <img src="https://streak-stats.demolab.com/?user=kensmoba&theme=tokyonight&hide_border=true" width="95%"/>
+### `// CYBERWARE_LOADOUT // TECH STACK`
 
-  <br/><br/>
+<table>
+  <tr>
+    <td align="right"><b><code>LANGUAGES</code></b></td>
+    <td align="left">
+      <img src="https://skillicons.dev/icons?i=rust,ts,js,py,cpp,html,css&theme=dark" alt="Languages"/>
+    </td>
+  </tr>
+  <tr>
+    <td align="right"><b><code>UI & DESKTOP</code></b></td>
+    <td align="left">
+      <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,electron,tauri,vite&theme=dark" alt="Frontend and Desktop"/>
+    </td>
+  </tr>
+  <tr>
+    <td align="right"><b><code>BACKEND & DB</code></b></td>
+    <td align="left">
+      <img src="https://skillicons.dev/icons?i=nodejs,express,supabase,postgres&theme=dark" alt="Backend and Data"/>
+    </td>
+  </tr>
+  <tr>
+    <td align="right"><b><code>TOOLING</code></b></td>
+    <td align="left">
+      <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker,linux,figma&theme=dark" alt="Tools"/>
+    </td>
+  </tr>
+</table>
 
-  <!-- Smooth Activity Wave -->
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kensmoba&theme=tokyo-night&hide_border=true&area=true" width="95%"/>
 </div>
 
-<br/>
-
-<!-- Interactive Collapsible Diagnostics -->
 <div align="center">
-  <details>
-    <summary><b>🔍 Click to Expand System Diagnostics & Bio</b></summary>
-    <br/>
-    <p align="left">
-      • <b>Primary OS:</b> Windows / Linux (Ubuntu)<br/>
-      • <b>Editor of Choice:</b> VS Code with Cyberpunk Theme<br/>
-      • <b>Current Focus:</b> Building AI Agents & High-Performance Web Apps<br/>
-      • <b>Collaboration:</b> Open for innovative open-source AI projects
-    </p>
-  </details>
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:07070d,25:fcee0a,50:ff007f,75:00f5ff,100:07070d&height=2" width="100%" alt="Divider"/>
 </div>
 
+<div align="center">
+
+### `// SYSTEM_TELEMETRY // ANALYTICS`
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kensmoba&theme=synthwave" width="96%" alt="Profile Summary Details"/>
+
+<br/><br/>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=kensmoba&show_icons=true&hide_border=false&bg_color=07070d&border_color=ff007f&title_color=00f5ff&icon_color=fcee0a&text_color=e2e8f0" height="165" alt="GitHub Stats"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kensmoba&layout=compact&hide_border=false&bg_color=07070d&border_color=00f5ff&title_color=ff007f&text_color=e2e8f0" height="165" alt="Top Languages"/>
+</p>
+
 <br/>
 
-<!-- Developer Byte Joke Widget -->
-<div align="center">
-  <img src="https://readme-jokes.vercel.app/api?theme=tokyonight&bg_color=0d1117&color=00f2fe" alt="Dev Joke" />
+<img src="https://streak-stats.demolab.com/?user=kensmoba&background=07070d&border=ff007f&stroke=2e1065&ring=00f5ff&fire=fcee0a&currStreakNum=ffffff&sideNums=00f5ff&currStreakLabel=ff007f&sideLabels=e2e8f0&dates=9d00ff" width="72%" alt="GitHub Streak"/>
+
 </div>
 
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:07070d,25:ff007f,50:fcee0a,75:00f5ff,100:07070d&height=2" width="100%" alt="Divider"/>
+</div>
+
+<div align="center">
+
+### `// ESTABLISH_UPLINK`
+
+<p>
+  <a href="https://kenny-portfolio-roan.vercel.app">
+    <img src="https://img.shields.io/badge/PORTFOLIO-FCEE0A?style=for-the-badge&logo=vercel&logoColor=07070D" alt="Portfolio"/>
+  </a>
+  <a href="https://github.com/kensmoba">
+    <img src="https://img.shields.io/badge/GITHUB-00F5FF?style=for-the-badge&logo=github&logoColor=07070D" alt="GitHub"/>
+  </a>
+  <!-- Ganti dengan Email & LinkedIn asli kamu lalu hapus tanda komentar -->
+  <!--
+  <a href="mailto:YOUR_EMAIL@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-FF007F?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  <a href="https://linkedin.com/in/YOUR_USERNAME">
+    <img src="https://img.shields.io/badge/LINKEDIN-9D00FF?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  -->
+</p>
+
 <br/>
 
-<!-- Social Links & Footer -->
-<div align="center">
-  <h3>📫 Connect With Me</h3>
-  <br/>
-  <p>
-    <a href="https://github.com/kensmoba">
-      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-    </a>
-    <a href="mailto:kennyjosiah@example.com">
-      <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-    </a>
-    <a href="https://linkedin.com">
-      <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-    </a>
-  </p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00f5ff,35:ff007f,70:1a0033,100:07070d&height=120&section=footer" width="100%" alt="Cyberpunk Footer Wave"/>
 
-  <br/>
-
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,30,40,50&height=120&section=footer" width="100%"/>
 </div>

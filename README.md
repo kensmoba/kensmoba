@@ -1,7 +1,7 @@
 <div align="center">
 
   <!-- Cyberpunk Neon Hero Banner -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:07070d,35:1a0033,70:ff007f,100:00f5ff&height=220&section=header&text=KENNY%20JOSIAH%20SILAEN&fontSize=42&fontColor=fcee0a&fontAlignY=38&desc=%5B%20IT%20PROJECT%20MANAGER%20%2F%2F%20FULL-STACK%20%26%20AI%20ENGINEER%20%5D&descSize=15&descColor=00f5ff&descAlignY=63&animation=twinkling&stroke=00f5ff&strokeWidth=1" width="100%" alt="Kenny Josiah Silaen Cyberpunk Banner"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:07070d,35:1a0033,70:ff007f,100:00f5ff&height=220&section=header&text=KENNY%20JOSIAH%20SILAEN&fontSize=42&fontColor=fcee0a&fontAlignY=38&desc=%5B%20IT%20PROJECT%20MANAGER%20%2F%2F%20FULL-STACK%20%2B%20AI%20ENGINEER%20%5D&descSize=15&descAlignY=63&animation=twinkling&stroke=00f5ff&strokeWidth=1" width="100%" alt="Kenny Josiah Silaen Cyberpunk Banner"/>
 
   <!-- Neon Glitch Divider -->
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00f5ff,50:ff007f,100:fcee0a&height=3&section=header" width="90%" alt="Neon Divider"/>
